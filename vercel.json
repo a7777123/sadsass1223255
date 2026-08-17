@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/consultar.ts": {
+      "maxDuration": 15
+    }
+  }
+}

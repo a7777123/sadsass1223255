@@ -1,0 +1,6 @@
+node_modules/
+.env
+.vercel
+
+# doc com a api key em texto puro — não subir pro GitHub
+apido sistema.txt

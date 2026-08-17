@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Portal de Entregas — Confirmação por CPF</title>
+  <meta name="description" content="Consulte seu pedido pelo CPF e gere o código de confirmação de entrega." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topo">
+    <div class="logo">📦 Portal de Entregas</div>
+    <p>Consulte seu pedido e gere o código de confirmação de entrega</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Consultar meu pedido</h2>
+      <p class="subtitulo">Digite seu CPF para ver os dados do pedido e gerar o código de confirmação de entrega.</p>
+
+      <form id="form-cpf" autocomplete="off">
+        <label for="cpf">CPF</label>
+        <input
+          type="text"
+          id="cpf"
+          name="cpf"
+          inputmode="numeric"
+          placeholder="000.000.000-00"
+          maxlength="14"
+          required
+        />
+        <button type="submit" class="primario" id="btn-consultar">Consultar pedido</button>
+      </form>
+      <p class="aviso">
+        Seus dados são usados apenas para localizar seu pedido nesta consulta e não são
+        compartilhados com terceiros.
+      </p>
+    </section>
+
+    <div id="area-mensagem"></div>
+    <div id="area-resultados"></div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

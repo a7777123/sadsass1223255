@@ -1,0 +1,289 @@
+:root {
+  --azul: #1656d6;
+  --azul-escuro: #0d3a94;
+  --verde: #16a34a;
+  --vermelho: #dc2626;
+  --texto: #1a1f2b;
+  --texto-suave: #5b6472;
+  --fundo: #f2f4f8;
+  --card: #ffffff;
+  --borda: #e2e6ee;
+  --raio: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topo {
+  background: linear-gradient(135deg, var(--azul), var(--azul-escuro));
+  color: #fff;
+  padding: 28px 20px 36px;
+  text-align: center;
+}
+
+.topo .logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.topo p {
+  margin: 8px 0 0;
+  opacity: 0.9;
+  font-size: 0.95rem;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 480px;
+  margin: -20px auto 0;
+  padding: 0 16px 40px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--raio);
+  box-shadow: 0 8px 24px rgba(20, 30, 60, 0.08);
+  padding: 20px;
+  margin-bottom: 16px;
+  border: 1px solid var(--borda);
+}
+
+.card h2 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+}
+
+.card .subtitulo {
+  margin: 0 0 16px;
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--texto-suave);
+}
+
+input[type="text"] {
+  width: 100%;
+  font-size: 1.1rem;
+  padding: 14px 14px;
+  border-radius: 10px;
+  border: 1.5px solid var(--borda);
+  outline: none;
+  transition: border-color 0.15s;
+  letter-spacing: 0.02em;
+}
+
+input[type="text"]:focus {
+  border-color: var(--azul);
+}
+
+button {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 15px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 14px;
+  transition: opacity 0.15s, transform 0.05s;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button.primario {
+  background: var(--azul);
+  color: #fff;
+}
+
+button.primario:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+button.secundario {
+  background: #eef2fb;
+  color: var(--azul-escuro);
+}
+
+.aviso {
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+  margin-top: 10px;
+  line-height: 1.4;
+}
+
+.mensagem {
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 0.92rem;
+  margin-bottom: 14px;
+}
+
+.mensagem.erro {
+  background: #fdecec;
+  color: var(--vermelho);
+  border: 1px solid #f5c6c6;
+}
+
+.mensagem.sucesso {
+  background: #e9f9ef;
+  color: var(--verde);
+  border: 1px solid #bfeccc;
+}
+
+.mensagem.info {
+  background: #eef2fb;
+  color: var(--azul-escuro);
+  border: 1px solid #d7e0f7;
+}
+
+.pedido {
+  border-top: 3px solid var(--azul);
+}
+
+.pedido .linha-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+
+.pedido .numero-pedido {
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+}
+
+.status-pill {
+  display: inline-block;
+  background: #eef2fb;
+  color: var(--azul-escuro);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.bloco-info {
+  margin-bottom: 14px;
+}
+
+.bloco-info h3 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--texto-suave);
+  margin: 0 0 4px;
+}
+
+.bloco-info p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.token-box {
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul));
+  color: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  text-align: center;
+  margin-top: 4px;
+}
+
+.token-box .rotulo {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.85;
+  margin-bottom: 6px;
+}
+
+.token-box .digitos {
+  font-family: "SFMono-Regular", Consolas, Menlo, monospace;
+  font-size: 2.1rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  padding-left: 0.28em;
+}
+
+.token-box .instrucao {
+  font-size: 0.8rem;
+  opacity: 0.9;
+  margin-top: 10px;
+  line-height: 1.4;
+}
+
+.spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2.5px solid rgba(255, 255, 255, 0.4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: girar 0.7s linear infinite;
+  vertical-align: -4px;
+  margin-right: 8px;
+}
+
+@keyframes girar {
+  to { transform: rotate(360deg); }
+}
+
+.rodape {
+  text-align: center;
+  padding: 20px 16px 30px;
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+}
+
+.rodape a {
+  color: var(--texto-suave);
+  text-decoration: underline;
+}
+
+.oculto {
+  display: none !important;
+}
+
+@media (min-width: 540px) {
+  .topo {
+    padding: 40px 20px 48px;
+  }
+  main {
+    margin-top: -28px;
+  }
+  .card {
+    padding: 26px;
+  }
+}
